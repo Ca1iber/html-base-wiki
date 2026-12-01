@@ -31,34 +31,34 @@ timestamp-attr-type,object,file,results,02_System_reference/02.10_Data_Logging/0
 analysis-views,object,gui,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.13.02.04.03_Displaying_test_results_in_analysis_views.htm,done,
 hv-protection,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.03_HV__High-Voltage__protection.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.01_HV_protection_-_Root_causes_for_high-voltage_damages.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.02_HV_protection_-_Compliance_range.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03_HV_protection_-_Recommended_protection_circuitry.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03.01_HV_protection_-_Clamp_diodes.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03.02_HV_protection_-_Clamp_regulator.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03.03_HV_protection_-_DC_supply.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.04_HV_protection_-_Impact_on_stimulations_and_measurements.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.04.01_HV_protection_-_Impact_on_leakage_current_example.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.04.02_HV_protection_-_Impact_on_rise_time_example.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.08.01.01.05_AVI64_HV__High-Voltage__protection.htm,todo,
 pogocabling-section,object,file,pin,02_System_reference/02.04_Model_File_and_Licensing/02.04.01.03.02.02_POGOCABLING_section.htm;02_System_reference/02.04_Model_File_and_Licensing/02.04.01.03.02.02.01_Pogocabling_entries_for_various_card_types.htm;02_System_reference/02.04_Model_File_and_Licensing/02.04.01.03.02.02.02_Conversions__pogo_mapping_file__-__POGOCABLING.htm,done,
-constraint-level-mode-context-match,constraint,L1,level,02_System_reference/02.06_Command_Reference/02.06.03.01.03.01_Mode_contexts.htm,todo,回填（页面先建；sources 共 3 条，此处只记第一条）
-constraint-timing-mode-context-match,constraint,L1,timing,02_System_reference/02.06_Command_Reference/02.06.03.01.03.01_Mode_contexts.htm,todo,回填（页面先建；sources 共 2 条，此处只记第一条）
-cross-card-ganging-requires-ddic,constraint,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.65_DFPS__DFPS__-__DeFine_Power_Supply.htm,todo,回填（页面先建；sources 共 4 条，此处只记第一条）
+constraint-level-mode-context-match,constraint,L1,level,02_System_reference/02.06_Command_Reference/02.06.03.01.03.01_Mode_contexts.htm,done,回填（页面先建；sources 共 3 条，此处只记第一条）
+constraint-timing-mode-context-match,constraint,L1,timing,02_System_reference/02.06_Command_Reference/02.06.03.01.03.01_Mode_contexts.htm,done,回填（页面先建；sources 共 2 条，此处只记第一条）
+cross-card-ganging-requires-ddic,constraint,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.65_DFPS__DFPS__-__DeFine_Power_Supply.htm,done,回填（页面先建；sources 共 4 条，此处只记第一条）
 error-data-queue-empty,error,,,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.03.05.02.01_Data_Queue_Empty_error.htm,todo,回填（页面先建；sources 共 1 条，此处只记第一条）
 error-flexlm-license-codes,error,,,02_System_reference/02.04_Model_File_and_Licensing/02.04.05.09_Error_handling.htm,todo,回填（页面先建；sources 共 3 条，此处只记第一条）
 error-model-file-rejected-at-startup,error,,,02_System_reference/02.04_Model_File_and_Licensing/02.04.05.09_Error_handling.htm,todo,回填（页面先建；sources 共 6 条，此处只记第一条）
 error-result-server-transmission-timeout,error,,,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.02.08.01_Result_Server_transmission_timeout.htm,todo,回填（页面先建；sources 共 1 条，此处只记第一条）
 error-utility-power-supply-not-enabled,error,,,02_System_reference/02.03_DUT_board_design_reference/02.03.05.06.03_External_utility_power_supply_-_Installation__diagnostics__troubleshooti.htm,todo,回填（页面先建；sources 共 1 条，此处只记第一条）
 error-workspace-in-use,error,,,01_Getting_started/01.01_SmarTest_Work_Center/01.01.04.02_Warnings_and_error_messages_when_starting_SmarTest.htm,todo,回填（页面先建；sources 共 1 条，此处只记第一条）
-execution-context-requires-firmware-definition,constraint,L1,pattern,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.135_NB_DIGITAL_CAPTURE_START.htm,todo,回填（页面先建；sources 共 8 条，此处只记第一条）
-label-edit-requires-tstl-selection,constraint,L1,pattern,02_System_reference/02.06_Command_Reference/02.06.07.01.07.01.02_Creating_a_label_with_edit_commands.htm,todo,回填（页面先建；sources 共 10 条，此处只记第一条）
+execution-context-requires-firmware-definition,constraint,L1,pattern,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.135_NB_DIGITAL_CAPTURE_START.htm,done,回填（页面先建；sources 共 8 条，此处只记第一条）
+label-edit-requires-tstl-selection,constraint,L1,pattern,02_System_reference/02.06_Command_Reference/02.06.07.01.07.01.02_Creating_a_label_with_edit_commands.htm,done,回填（页面先建；sources 共 10 条，此处只记第一条）
 level,stage,,,01_Getting_started/01.07_Testing_a_Basic_Digital_Device/01.07.01.01.01_Device_directory_structure.htm,done,回填（页面先建；sources 共 100 条，此处只记第一条）
-pals-before-other-setup,constraint,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.173_PALS__PALS__-__Pin_ALlocation_for_multiple_Sites.htm,todo,回填（页面先建；sources 共 1 条，此处只记第一条）
+pals-before-other-setup,constraint,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.173_PALS__PALS__-__Pin_ALlocation_for_multiple_Sites.htm,done,回填（页面先建；sources 共 1 条，此处只记第一条）
 pattern,stage,,,01_Getting_started/01.07_Testing_a_Basic_Digital_Device/01.07.01_Testing_a_basic_digital_device.htm,done,回填（页面先建；sources 共 102 条，此处只记第一条）
 pin,stage,,,02_System_reference/02.06_Command_Reference/02.06.03_Pin_configuration_setup_commands.htm,done,回填（页面先建；sources 共 112 条，此处只记第一条）
-pin-config-locked-during-test,constraint,L1,pin,02_System_reference/02.06_Command_Reference/02.06.03_Pin_configuration_setup_commands.htm,todo,回填（页面先建；sources 共 2 条，此处只记第一条）
-pin-config-requires-sequencer-off,constraint,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.63_DFPN__DFPN__-__DeFine_Pin_Name.htm,todo,回填（页面先建；sources 共 5 条，此处只记第一条）
+pin-config-locked-during-test,constraint,L1,pin,02_System_reference/02.06_Command_Reference/02.06.03_Pin_configuration_setup_commands.htm,done,回填（页面先建；sources 共 2 条，此处只记第一条）
+pin-config-requires-sequencer-off,constraint,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.63_DFPN__DFPN__-__DeFine_Pin_Name.htm,done,回填（页面先建；sources 共 5 条，此处只记第一条）
 project,stage,,,01_Getting_started/01.01_SmarTest_Work_Center/01.01.04_SmarTest_workspaces.htm,done,回填（页面先建；sources 共 64 条，此处只记第一条）
-rdi-call-requires-begin-end-block,constraint,L1,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.13.12.01.01.04_copyLabel.htm,todo,回填（页面先建；sources 共 6 条，此处只记第一条）
-referenced-set-requires-prior-definition,constraint,L1,pattern,02_System_reference/02.06_Command_Reference/02.06.02.02.11_BSVE_-__Bulk_Set_Value_Evaluation.htm,todo,回填（页面先建；sources 共 9 条，此处只记第一条）
+rdi-call-requires-begin-end-block,constraint,L1,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.13.12.01.01.04_copyLabel.htm,done,回填（页面先建；sources 共 6 条，此处只记第一条）
+referenced-set-requires-prior-definition,constraint,L1,pattern,02_System_reference/02.06_Command_Reference/02.06.02.02.11_BSVE_-__Bulk_Set_Value_Evaluation.htm,done,回填（页面先建；sources 共 9 条，此处只记第一条）
 results,stage,,,02_System_reference/02.06_Command_Reference/02.06.11_Test_Result_Commands.htm,done,回填（页面先建；sources 共 0 条，此处只记第一条）
 run,stage,,,02_System_reference/02.08_Setup_and_Result_Tools/02.08.01.01_Digital_test_setup_flow.htm,done,回填（页面先建；sources 共 64 条，此处只记第一条）
-site-focus-required-before-command,constraint,L1,run,02_System_reference/02.06_Command_Reference/02.06.01.05_Site_dependent_firmware_commands.htm,todo,回填（页面先建；sources 共 2 条，此处只记第一条）
-smc-background-process-locks-config,constraint,L1,run,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.231.01_SMC_ARM.htm,todo,回填（页面先建；sources 共 5 条，此处只记第一条）
-synchronized-pins-require-same-test-processor,constraint,L1,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.06.02.01_AVI64_pogo_pin_assignment.htm,todo,回填（页面先建；sources 共 10 条，此处只记第一条）
+site-focus-required-before-command,constraint,L1,run,02_System_reference/02.06_Command_Reference/02.06.01.05_Site_dependent_firmware_commands.htm,done,回填（页面先建；sources 共 2 条，此处只记第一条）
+smc-background-process-locks-config,constraint,L1,run,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.231.01_SMC_ARM.htm,done,回填（页面先建；sources 共 5 条，此处只记第一条）
+synchronized-pins-require-same-test-processor,constraint,L1,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.06.02.01_AVI64_pogo_pin_assignment.htm,done,回填（页面先建；sources 共 10 条，此处只记第一条）
 testflow,stage,,,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32_Testflow_Tool.htm,done,回填（页面先建；sources 共 71 条，此处只记第一条）
 testmethod,stage,,,01_Getting_started/01.06_Test_methods/01.06.01_Test_Method_Introduction.htm,done,回填（页面先建；sources 共 38 条，此处只记第一条）
-testname-requires-matching-limits,constraint,L1,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.05.03.01_Continuity.htm,todo,回填（页面先建；sources 共 7 条，此处只记第一条）
+testname-requires-matching-limits,constraint,L1,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.05.03.01_Continuity.htm,done,回填（页面先建；sources 共 7 条，此处只记第一条）
 timing,stage,,,01_Getting_started/01.07_Testing_a_Basic_Digital_Device/01.07.01.01.01_Device_directory_structure.htm,done,回填（页面先建；sources 共 72 条，此处只记第一条）
 ctxt,object,L1,level,02_System_reference/02.06_Command_Reference/02.06.02.02.35_CTXT__CTXT__-__ConTeXT.htm,done,
 dfpn,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.63_DFPN__DFPN__-__DeFine_Pin_Name.htm,done,
@@ -362,3 +362,25 @@ udup,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.301_U
 udut,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.302_UDUT_-__UnDefine_UTility_line.htm,done,§12 自发现：被 1 处链；stage 取自链它的 `[[pin]]`（最近的一段，**不是归属**）
 udvp,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.03.02.29_UDVP_-__UnDefine_Virtual_Pin.htm,skeleton,§12 自发现：被 1 处链；stage 取自链它的 `[[pin]]`（最近的一段，**不是归属**）
 index-objects,object,n/a,,,todo,回填（页面先建；sources 共 0 条，此处只记第一条）
+hvm-api-requires-online-session,constraint,L3,run,02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.01.04_GetOnlineSmartestSessionID.htm,done,
+blc-commands-require-execution-state,constraint,L2,testmethod,02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.02.01_AbortBLC.htm,done,
+hvm-api-requires-device-loaded,constraint,L3,project,02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.01.03_GetFlexLMLicenseState.htm,done,
+bfm-analysis-requires-loaded-bitmaps,constraint,gui,run,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.04.04.02.04.03_Specifying_an_analysis_area.htm,done,
+bsve-requires-bsvr,constraint,L1,level,02_System_reference/02.06_Command_Reference/02.06.02.02.11_BSVE_-__Bulk_Set_Value_Evaluation.htm,done,
+jswf-requires-jscf,constraint,L1,timing,02_System_reference/02.06_Command_Reference/02.06.02.02.151_JSWF__-__Jitter_Set_WaveForm.htm,done,
+dps-error-state-requires-reconnect,constraint,L1,run,02_System_reference/02.07_Test_Method_Reference/02.07.05.02.03_DpsStatus.htm,done,
+torn-requires-tocf,constraint,L1,timing,02_System_reference/02.06_Command_Reference/02.06.02.02.263_TORN__-__Timing_level_Offset_search_RuN.htm,done,
+search-requires-active-sites,constraint,L1,run,02_System_reference/02.06_Command_Reference/02.06.02.02.263_TORN__-__Timing_level_Offset_search_RuN.htm,done,
+dfpc-requires-dfpn,constraint,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.62_DFPC__DFPC__-__DeFine_Pin_Comment.htm,done,
+protocol-aware-requires-statemap,constraint,L2,pattern,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.22.11.01_Defining_a_new_Protocol__MDIO.htm,done,
+hvm-execution-api-state-preconditions,constraint,L3,run,02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.02.02_AbortTestFLow.htm,done,
+result-query-requires-executed-pattern,constraint,L1,results,02_System_reference/02.06_Command_Reference/02.06.02.02.115_ERRE__-__Expected_and_Received_Results_of_Events.htm,done,
+apdv-requires-genv-rptv-mrpt,constraint,L1,pattern,02_System_reference/02.06_Command_Reference/02.06.02.02.02_APDV_-__APpenD_Vectors.htm,done,
+apdv-requires-vdcp,constraint,L1,pattern,02_System_reference/02.06_Command_Reference/02.06.02.02.02_APDV_-__APpenD_Vectors.htm,done,
+apts-requires-vector-generation,constraint,L1,pattern,02_System_reference/02.06_Command_Reference/02.06.02.02.04_APTS_-__APpend_TeSt.htm,done,
+bcmt-requires-load-or-app-mode,constraint,L1,pattern,02_System_reference/02.06_Command_Reference/02.06.02.02.08_BCMT__BCMT__-__Binary_CoMmenT.htm,done,
+cdcp-requires-sqsl,constraint,L1,testflow,02_System_reference/02.06_Command_Reference/02.06.02.02.15_CDCP__-__Cycle_Device_Cycle_Parameter.htm,done,
+test-requires-primary-sets,constraint,L1,testflow,02_System_reference/02.06_Command_Reference/02.06.02.02.15_CDCP__-__Cycle_Device_Cycle_Parameter.htm,done,
+ctst-requires-dfct,constraint,L1,testmethod,02_System_reference/02.06_Command_Reference/02.06.02.02.34_CTST__-__Continuity_TeST.htm,done,
+exsr-requires-rssr-query,constraint,L1,run,02_System_reference/02.06_Command_Reference/02.06.02.02.121_EXSR_-__EXecute_SeaRch.htm,done,
+wave-requires-logical-waveform,constraint,L1,timing,02_System_reference/02.06_Command_Reference/02.06.02.02.333_WAVE__WAVE__-__WAVEform.htm,done,
