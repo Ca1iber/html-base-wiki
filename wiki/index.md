@@ -24,7 +24,15 @@
 
 ## 映射
 
-（待建）
+- [[mapping-project]] — 建工程 / workspace / device / `.technology`
+- [[mapping-pin]] — Pin / 通道 / pin 配置文件
+- [[mapping-level]] — 电平 / equation / spec / DPS
+- [[mapping-timing]] — 波形 / wavetable / timing spec
+- [[mapping-pattern]] — pattern / burst / sequencer 指令
+- [[mapping-testmethod]] — test method 工程 / 参数 / 判定
+- [[mapping-testflow]] — testflow 结构 / 运行 / flag
+- [[mapping-run]] — 运行 / 调试 / site 控制
+- [[mapping-results]] — Error Map / 数据日志 / STDF
 
 ## 对象
 

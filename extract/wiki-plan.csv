@@ -131,15 +131,15 @@ apg-pattern-file,object,file,pattern,02_System_reference/02.12_Memory_Test_Plus_
 apg-program-file,object,file,pattern,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.03.03.03_APG_program_file.htm,done,
 device-access-file,object,file,pattern,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.03.03.04_Device_access_file.htm,done,
 pin-mapping-file,object,file,pattern,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.03.03.06_Pin_mapping_file.htm,done,
-mapping-pin,mapping,n/a,pin,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.18.04_Pin_configuration_file.htm,todo,回填（页面先建；sources 共 14 条，此处只记第一条）
-mapping-level,mapping,n/a,level,01_Getting_started/01.07_Testing_a_Basic_Digital_Device/01.07.01.03_Setting_up_your_levels.htm,todo,回填（页面先建；sources 共 46 条，此处只记第一条）
-mapping-pattern,mapping,n/a,pattern,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.16_Pattern_Tools.htm,todo,回填（页面先建；sources 共 40 条，此处只记第一条）
-mapping-project,mapping,n/a,project,01_Getting_started/01.01_SmarTest_Work_Center/01.01.07.02.01.02_Technology_file_for_a_device.htm,todo,回填（页面先建；sources 共 32 条，此处只记第一条）
-mapping-results,mapping,n/a,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.08.01_Error_Map.htm,todo,回填（页面先建；sources 共 24 条，此处只记第一条）
-mapping-run,mapping,n/a,run,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32.02.03_Running_a_testflow.htm,todo,回填（页面先建；sources 共 36 条，此处只记第一条）
-mapping-testflow,mapping,n/a,testflow,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32_Testflow_Tool.htm,todo,回填（页面先建；sources 共 42 条，此处只记第一条）
-mapping-testmethod,mapping,n/a,testmethod,01_Getting_started/01.06_Test_methods/01.06.02.01_1._Create_a_Test_Method_Project.htm,todo,回填（页面先建；sources 共 31 条，此处只记第一条）
-mapping-timing,mapping,n/a,timing,01_Getting_started/01.07_Testing_a_Basic_Digital_Device/01.07.01.04.02_Setting_up_the_wavetables.htm,todo,回填（页面先建；sources 共 68 条，此处只记第一条）
+mapping-pin,mapping,n/a,pin,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.18.04_Pin_configuration_file.htm,done,已建（sources 见页面 frontmatter）
+mapping-level,mapping,n/a,level,01_Getting_started/01.07_Testing_a_Basic_Digital_Device/01.07.01.03_Setting_up_your_levels.htm,done,已建（sources 见页面 frontmatter）
+mapping-pattern,mapping,n/a,pattern,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.16_Pattern_Tools.htm,done,已建（sources 见页面 frontmatter）
+mapping-project,mapping,n/a,project,01_Getting_started/01.01_SmarTest_Work_Center/01.01.07.02.01.02_Technology_file_for_a_device.htm,done,已建（sources 见页面 frontmatter）
+mapping-results,mapping,n/a,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.08.01_Error_Map.htm,done,已建（sources 见页面 frontmatter）
+mapping-run,mapping,n/a,run,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32.02.03_Running_a_testflow.htm,done,已建（sources 见页面 frontmatter）
+mapping-testflow,mapping,n/a,testflow,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32_Testflow_Tool.htm,done,已建（sources 见页面 frontmatter）
+mapping-testmethod,mapping,n/a,testmethod,01_Getting_started/01.06_Test_methods/01.06.02.01_1._Create_a_Test_Method_Project.htm,done,已建（sources 见页面 frontmatter）
+mapping-timing,mapping,n/a,timing,01_Getting_started/01.07_Testing_a_Basic_Digital_Device/01.07.01.04.02_Setting_up_the_wavetables.htm,done,已建（sources 见页面 frontmatter）
 pin-configuration-file,object,file,pin,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.18.04_Pin_configuration_file.htm;02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.18.05_Pin_configuration_master_file.htm;02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.03.03.09.01_Pin_configuration_file.htm,done,
 level-file,object,file,level,02_System_reference/02.06_Command_Reference/02.06.05.01.04.02_Structure_of_an_equation_based_level_setup.htm;02_System_reference/02.06_Command_Reference/02.06.05.01.05_Data_Organization_of_Fixed_Levels.htm,skeleton,
 test-program-explorer,object,gui,project,01_Getting_started/01.01_SmarTest_Work_Center/01.01.07.02.02_Test_Program_Explorer.htm,done,

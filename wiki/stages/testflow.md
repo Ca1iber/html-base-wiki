@@ -160,6 +160,7 @@ sources:
   - 02_System_reference/02.09_Test_Program_Management/02.09.01.09.17_GetTestflowRevisionInfo.htm
   - 02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.02.19_DownloadTestflow.htm
   - 02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.02.21_ExecBLC.htm
+  - 02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.02.22_ExecTestflow.htm
   - 02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.02.30_LoadTestflowSync.htm
   - 02_System_reference/02.09_Test_Program_Management/02.09.01.11.03.06_Synchronous_testflow_execution_API.htm
   - 02_System_reference/02.09_Test_Program_Management/02.09.01.11.03.06.01_DownloadTestflowSync.htm
@@ -638,6 +639,7 @@ VAR_default: <file_name>
 | `LoadTestflowSync` | 把 testflow 载入 SmarTest（不下载 setups），可指定替代 setup 元素。 | 需要 device 已设置；替代类型限 `SETUP:LEVEL` / `SETUP:TIMING` / `SETUP:VECTOR` / `SETUP:PIN_CONFIG` / `SETUP:PIN_ATTRIBUTE` / `SETUP:WAVEFORM` / `SETUP:ROUTING` / `SETUP:ANALOG_CONTROL` / `SETUP:CHANNEL_ATTRIBUTE`（`02.09.01.10.03.02.02.30`）。 |
 | `DownloadTestflow` | 把指定 testflow 及其全部 setup 文件下载到 tester；过程中发异步事件。 | 需要 device 已设置；不指定 testflow name 时须先 `LoadTestflowSync` / `LoadTestprogramSync` 或已有 testflow 载入（`02.09.01.10.03.02.02.19`）。 |
 | `ExecBLC` | 异步执行一个 BLC 可执行客户端。 | 可等 HVM 事件 `TESTPROGRAM_EXEC_STARTED` 判断是否在跑；要求 SmarTest 状态 idle（`02.09.01.10.03.02.02.21`）。 |
+| `ExecTestflow` | 执行已下载到 tester 的 testflow；开始发 `TESTFLOW_EXEC_STARTED`，结束发 `TESTFLOW_EXEC_COMPLETED`（`02.09.01.10.03.02.02.22`）。 | 需先下载 testflow；参数含 `SITE_ID_FOR_SITES` / `SITE_SETUP_FOR_SITES`（同页错误表点名）。 |
 
 **文档事实**：`DownloadTestflow` 会发 `TESTFLOW_DOWNLOAD_STARTED` / `TESTFLOW_DOWNLOAD_COMPLETED`，每个 setup 文件还会发 `SETUPFILE_DOWNLOAD_STARTED` / `SETUPFILE_DOWNLOAD_COMPLETED`。
 
@@ -658,7 +660,7 @@ VAR_default: <file_name>
 ### L3 覆盖结论与未覆盖项
 
 - **文档未覆盖**：本次未找到 TPI 中「创建/编辑 testflow 序列」的 routine；`DataManager` 只提供文件级 load/save/delete/optimize 操作。
-- **本次未找到**：HVM 的异步 testflow 执行命令清单（`02.09.01.11.03.06` 只说 `There are also some HVM APIs defined to execute the testflow asynchronously.`，未在该篇列出）。已找到的相邻 API 是 `LoadTestflowSync` / `DownloadTestflow` / `ExecBLC`。
+- **文档事实（原「未找到」已补）**：HVM 的异步 testflow 执行入口是 `ExecTestflow`（`02.09.01.10.03.02.02.22`）——执行已下载的 testflow，以 `TESTFLOW_EXEC_STARTED` / `TESTFLOW_EXEC_COMPLETED` 报告开始与结束。`02.09.01.11.03.06` 只说 `There are also some HVM APIs defined to execute the testflow asynchronously.`，没有在该篇列出清单；入口要从 HVM 章逐篇找。
 - **建议**：外部自动化优先用 Test Suite Control API 做 suite 级设置与执行、用 BLC 同步 API 做整条 testflow 的下载/执行；Test Suite Control API 不能与 HVM API 或 BLC API 在同一客户端进程中并行使用，且不要和 Testflow UI 同时交互（`02.09.01.14`）。
 
 ## 产物

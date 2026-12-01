@@ -348,6 +348,64 @@ def check_object_index():
     return ok
 
 
+def check_mappings():
+    """映射页：frontmatter、五节、六列表头、sources、悬空链接。"""
+    ok = True
+    files = sorted((WIKI / 'mappings').glob('*.md')) if (WIKI / 'mappings').exists() else []
+    files = [p for p in files if not p.stem.startswith('index-')]
+    bad_rows = []
+    heads = '| 目的 | GUI 操作 | 文件 | L1 命令 | L2 API | L3 接口 |'
+    have = {p.stem for p in WIKI.rglob('*.md')}
+    for p in files:
+        text = read(p)
+        fm, lines = parse_frontmatter(text)
+        secs = h2_map(lines)
+        probs = []
+        if fm is None or fm.get('type') != 'mapping':
+            probs.append('type')
+        else:
+            if fm.get('layer') != 'n/a':
+                probs.append('layer')
+            if fm.get('stage') not in STAGES:
+                probs.append('stage')
+            if fm.get('verified') not in ('doc-only', 'tested'):
+                probs.append('verified')
+            src = fm.get('sources')
+            if not isinstance(src, list) or not src:
+                probs.append('sources')
+            else:
+                bad = [s for s in src if s not in DOCS_BY_REL]
+                if bad:
+                    probs.append('sources 查不到:' + bad[0])
+        for name, key in (('对照表', '对照表'), ('证据分档', '证据分档'),
+                          ('① 文档明说对应', '①'), ('③ 只有单侧', '③'),
+                          ('相关', '相关')):
+            if not any(k.startswith(key) for k in secs):
+                probs.append('缺节:' + name)
+        if heads not in text:
+            probs.append('缺六列表头')
+        body = strip_code(text)
+        for t in RE_WIKILINK.findall(body):
+            t = t.strip()
+            if t and t not in have:
+                probs.append('悬空:[[' + t + ']]')
+                break
+        if probs:
+            ok = False
+            bad_rows.append((p.stem, probs))
+
+    w('## 映射页 — 节 / frontmatter / sources')
+    w()
+    w(f'- 映射页 **{len(files)}** 个')
+    if not bad_rows:
+        w('- ✅ 全部通过（六列表头 / 五节 / frontmatter / sources / 链接）')
+    else:
+        for stem, probs in bad_rows:
+            w(f'- ❌ `{stem}`：{"; ".join(probs)}')
+    w()
+    return ok
+
+
 def main():
     if (sys.stdout.encoding or '').lower().replace('-', '') != 'utf8':
         sys.stdout.reconfigure(encoding='utf-8', errors='replace')
@@ -372,6 +430,7 @@ def main():
         ('第十五类 骨架占位符', cat15_skeleton(pages)),
         ('对象页 节/frontmatter/sources', check_objects()),
         ('对象页 index 覆盖', check_object_index()),
+        ('映射页 节/frontmatter/sources', check_mappings()),
     ]
     w('## 汇总')
     w()

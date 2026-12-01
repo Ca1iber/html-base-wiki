@@ -65,6 +65,11 @@
 
 - ✅ `index-objects.md` 覆盖全部 289 个对象页
 
+## 映射页 — 节 / frontmatter / sources
+
+- 映射页 **9** 个
+- ✅ 全部通过（六列表头 / 五节 / frontmatter / sources / 链接）
+
 ## 汇总
 
 | 检查 | 结果 |
@@ -79,4 +84,5 @@
 | 第十五类 骨架占位符 | ✅ 通过 |
 | 对象页 节/frontmatter/sources | ✅ 通过 |
 | 对象页 index 覆盖 | ✅ 通过 |
+| 映射页 节/frontmatter/sources | ✅ 通过 |
 

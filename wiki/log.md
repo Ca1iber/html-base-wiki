@@ -23,3 +23,10 @@
 ## [2026-12-01] lint | 建「已知缺口」页
 - 新增 `wiki/gaps.md`，`index.md` 末节加一条指针；`schema-pages.md` §6 补格式
 - 记录页面未建 / 约束只到 T1 / 抽取失败 / 未上机验证 / 检查器未覆盖五类缺口
+
+## [2026-12-01] ingest | 9 个 mapping 页完成
+- `mapping-project` 为格式样板；其余 8 页按同一六列表 + 逐格①/②/③矩阵铺开
+- 每页 `?` 与 `—` 不混用；①档均带逐字引文；②档先剔跨章重复投放
+- `check_pages.py` 新增映射页检查（六列表头 / 五节 / frontmatter / sources / 链接）
+- 顺手修正 [[testflow]]：补 `ExecTestflow`（`02.09.01.10.03.02.02.22`），原「未找到异步执行清单」改为事实记录
+- `wiki-plan.csv` 的 9 行 mapping 置 `done`
