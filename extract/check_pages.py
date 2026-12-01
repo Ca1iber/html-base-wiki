@@ -458,6 +458,63 @@ def check_errors():
     return ok
 
 
+def check_concepts():
+    """概念页：原理骨架、frontmatter、sources、悬空链接。"""
+    ok = True
+    files = sorted((WIKI / 'concepts').glob('*.md')) if (WIKI / 'concepts').exists() else []
+    bad_rows = []
+    need = ['是什么', '典型用法', '和谁有关', '版本', '出处']
+    have = {p.stem for p in WIKI.rglob('*.md')}
+    for p in files:
+        text = read(p)
+        fm, lines = parse_frontmatter(text)
+        secs = h2_map(lines)
+        probs = []
+        if fm is None or fm.get('type') != 'concept':
+            probs.append('type')
+        else:
+            if fm.get('verified') not in ('doc-only', 'tested'):
+                probs.append('verified')
+            src = fm.get('sources')
+            if not isinstance(src, list) or not src:
+                probs.append('sources')
+            else:
+                bad = [s for s in src if s not in DOCS_BY_REL]
+                if bad:
+                    probs.append('sources 查不到:' + bad[0])
+        for name in need:
+            if not any(k.startswith(name) for k in secs):
+                probs.append('缺节:' + name)
+        if any(k.startswith('报错条件') for k in secs):
+            probs.append('不应有报错条件节')
+        body = strip_code(text)
+        for t in RE_WIKILINK.findall(body):
+            t = t.strip()
+            if t and t not in have:
+                probs.append('悬空:[[' + t + ']]')
+                break
+        if probs:
+            ok = False
+            bad_rows.append((p.stem, probs))
+    idx = read(WIKI / 'index.md')
+    missing = [p.stem for p in files if f'[[{p.stem}]]' not in idx]
+    w('## 概念页 — 节 / frontmatter / sources')
+    w()
+    w(f'- 概念页 **{len(files)}** 个')
+    if not bad_rows:
+        w('- ✅ 全部通过（五节 / frontmatter / sources / 链接）')
+    else:
+        for stem, probs in bad_rows:
+            w(f'- ❌ `{stem}`：{"; ".join(probs)}')
+    if missing:
+        ok = False
+        w(f'- ❌ 根 `index.md` 漏列 {len(missing)} 页，例：{missing[:5]}')
+    else:
+        w(f'- ✅ `index.md` 覆盖全部 {len(files)} 个概念页')
+    w()
+    return ok
+
+
 def main():
     if (sys.stdout.encoding or '').lower().replace('-', '') != 'utf8':
         sys.stdout.reconfigure(encoding='utf-8', errors='replace')
@@ -484,6 +541,7 @@ def main():
         ('对象页 index 覆盖', check_object_index()),
         ('映射页 节/frontmatter/sources', check_mappings()),
         ('排错页 节/frontmatter/sources', check_errors()),
+        ('概念页 节/frontmatter/sources', check_concepts()),
     ]
     w('## 汇总')
     w()

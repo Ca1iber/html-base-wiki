@@ -75,6 +75,12 @@
 - 排错页 **6** 个
 - ✅ 全部通过（症状先行 / 七节 / frontmatter / sources / 链接）
 
+## 概念页 — 节 / frontmatter / sources
+
+- 概念页 **33** 个
+- ✅ 全部通过（五节 / frontmatter / sources / 链接）
+- ✅ `index.md` 覆盖全部 33 个概念页
+
 ## 汇总
 
 | 检查 | 结果 |
@@ -91,4 +97,5 @@
 | 对象页 index 覆盖 | ✅ 通过 |
 | 映射页 节/frontmatter/sources | ✅ 通过 |
 | 排错页 节/frontmatter/sources | ✅ 通过 |
+| 概念页 节/frontmatter/sources | ✅ 通过 |
 

@@ -5,31 +5,31 @@ data-navigation-views,object,gui,results,02_System_reference/02.08_Setup_and_Res
 cct-multiport-sequencer-synchronizer-api,object,L2,pattern,03_Use_cases_and_application_papers/03.03_How_to_use_Multiport_for_specific_Applications/03.03.05.09_CCT_Multiport_Sequencer_Synchronizer_API.htm,done,
 sharing-configuration-file,object,file,pin,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.02.05.06.07.07.02_Sharing_configuration_file.htm,done,
 device-architecture-file,object,file,pattern,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.03.03.05_Device_architecture_file.htm,done,
-pogo-pad-and-via-design,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.07_Pogo_pad_and_via_design.htm,todo,
+pogo-pad-and-via-design,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.07_Pogo_pad_and_via_design.htm,done,已建（sources 见页面 frontmatter）
 xps256-pmu-operating-mode,object,L2,level,02_System_reference/02.05_Test_Head_Cards/02.05.05.03.10.15_XPS256_programming_-_PMU_operating_mode.htm,done,
-pogo-block-compatibility,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.07.01_Pogo_block_compatibility.htm,todo,
-inter-layer-via-design,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.07.02_Inter-layer_via_design.htm,todo,
+pogo-block-compatibility,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.07.01_Pogo_block_compatibility.htm,done,已建（sources 见页面 frontmatter）
+inter-layer-via-design,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.07.02_Inter-layer_via_design.htm,done,已建（sources 见页面 frontmatter）
 xps256-programming-dps-operating-mode,object,L2,level,02_System_reference/02.05_Test_Head_Cards/02.05.05.03.10.07_XPS256_programming_-_DPS_operating_mode.htm,done,
 xps256-status-flags,object,L2,level,02_System_reference/02.05_Test_Head_Cards/02.05.05.03.10.02_XPS256_status_flags.htm,done,
 tpi-program-routines,object,L3,run,02_System_reference/02.09_Test_Program_Management/02.09.01.09_TPI_Program_Routines.htm,skeleton,
 test-suite-control-api,object,L3,run,02_System_reference/02.09_Test_Program_Management/02.09.01.14_Test_Suite_Control_API.htm,skeleton,
 dps128-dps64-cards,object,n/a,level,02_System_reference/02.05_Test_Head_Cards/02.05.05.01_DC_Scale_DPS128_DPS64_cards.htm;02_System_reference/02.05_Test_Head_Cards/02.05.05.01.03_DPS128___DPS64_functionality_and_features.htm;02_System_reference/02.05_Test_Head_Cards/02.05.05.01.04_DPS128___DPS64_hardware_overview.htm;02_System_reference/02.05_Test_Head_Cards/02.05.05.01.05_DPS128___DPS64_power_budget.htm;02_System_reference/02.05_Test_Head_Cards/02.05.05.01.09.01_DPS128_and_DPS64_pogo_cabling_and_model_file_configuration.htm,done,
 utility-line-assignments,object,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.04.01_Utility_line_assignments.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.04.02_Utility_line_characteristics.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.06.08_Pogo_pin_assignment_-_Utility_pogo_blocks.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.05.05_Internal_utility_power_supply__V93000_systems.htm,done,
-sequencer-controlled-utility-lines,concept,n/a,pattern,03_Use_cases_and_application_papers/03.09_How_to_set_up_sequencer_controlled_utility_lines/03.09.01_Sequencer-controlled_utility_lines.htm,todo,
-dut-board-grounding,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.09.04_Grounding.htm,todo,
+sequencer-controlled-utility-lines,concept,n/a,pattern,03_Use_cases_and_application_papers/03.09_How_to_set_up_sequencer_controlled_utility_lines/03.09.01_Sequencer-controlled_utility_lines.htm,done,已建（sources 见页面 frontmatter）
+dut-board-grounding,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.09.04_Grounding.htm,done,已建（sources 见页面 frontmatter）
 dps-aux-pin-task,object,L2,level,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.43.01_DPS_AUX_PIN_TASK.htm;02_System_reference/02.07_Test_Method_Reference/02.07.04.01.43.01.02_DPS_AUX_PIN_TASK.checkPowerFlags.htm,done,
 event-waveform-vfvm,object,L2,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.63.39_EVENT_WAVEFORM_VFVM.htm,done,
 hidden-upload,object,L2,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.10.04.05_Hidden_upload.htm,done,
 mtp-shared-test-commands,object,L2,testmethod,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.06.25_SHARING_CONFIGURATION.htm;02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.06.21_SHARED_CONTINUITY_TEST.htm;02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.06.23_SHARED_LEAKAGE_PARALLEL_TEST.htm,done,
 mtp-maintenance-operations,object,n/a,testmethod,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.03.04.12_Maintenance_operations.htm,done,
-gpib-lan-communication-conventions,concept,L3,project,02_System_reference/02.09_Test_Program_Management/02.09.01.03.06.01.04_Conventions_for_GPIB_LAN_communication.htm,todo,
+gpib-lan-communication-conventions,concept,L3,project,02_System_reference/02.09_Test_Program_Management/02.09.01.03.06.01.04_Conventions_for_GPIB_LAN_communication.htm,done,已建（sources 见页面 frontmatter）
 preprocessing-and-postprocessing-scripts,object,file,project,02_System_reference/02.09_Test_Program_Management/02.09.02.03.03_Preprocessing_and_postprocessing_scripts.htm,done,
 mtpt,object,file,project,02_System_reference/02.09_Test_Program_Management/02.09.03.04_MTPT__STPM_MCM_mapping_tables.htm,done,
-logical-boards,concept,n/a,pin,02_System_reference/02.04_Model_File_and_Licensing/02.04.01.02_Concepts_of_logical_boards.htm,todo,
+logical-boards,concept,n/a,pin,02_System_reference/02.04_Model_File_and_Licensing/02.04.01.02_Concepts_of_logical_boards.htm,done,已建（sources 见页面 frontmatter）
 tp360,object,gui,project,03_Use_cases_and_application_papers/03.13_Test_Program_360_Cookbook/03.13.03_Opening_TP360.htm,done,
 timestamp-attr-type,object,file,results,02_System_reference/02.10_Data_Logging/02.10.01.06.05.65_TimeStampAttrType.htm,done,
 analysis-views,object,gui,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.13.02.04.03_Displaying_test_results_in_analysis_views.htm,done,
-hv-protection,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.03_HV__High-Voltage__protection.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.01_HV_protection_-_Root_causes_for_high-voltage_damages.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.02_HV_protection_-_Compliance_range.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03_HV_protection_-_Recommended_protection_circuitry.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03.01_HV_protection_-_Clamp_diodes.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03.02_HV_protection_-_Clamp_regulator.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03.03_HV_protection_-_DC_supply.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.04_HV_protection_-_Impact_on_stimulations_and_measurements.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.04.01_HV_protection_-_Impact_on_leakage_current_example.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.04.02_HV_protection_-_Impact_on_rise_time_example.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.08.01.01.05_AVI64_HV__High-Voltage__protection.htm,todo,
+hv-protection,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.07.03_HV__High-Voltage__protection.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.01_HV_protection_-_Root_causes_for_high-voltage_damages.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.02_HV_protection_-_Compliance_range.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03_HV_protection_-_Recommended_protection_circuitry.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03.01_HV_protection_-_Clamp_diodes.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03.02_HV_protection_-_Clamp_regulator.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.03.03_HV_protection_-_DC_supply.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.04_HV_protection_-_Impact_on_stimulations_and_measurements.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.04.01_HV_protection_-_Impact_on_leakage_current_example.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.07.03.04.02_HV_protection_-_Impact_on_rise_time_example.htm;02_System_reference/02.03_DUT_board_design_reference/02.03.08.01.01.05_AVI64_HV__High-Voltage__protection.htm,done,已建（sources 见页面 frontmatter）
 pogocabling-section,object,file,pin,02_System_reference/02.04_Model_File_and_Licensing/02.04.01.03.02.02_POGOCABLING_section.htm;02_System_reference/02.04_Model_File_and_Licensing/02.04.01.03.02.02.01_Pogocabling_entries_for_various_card_types.htm;02_System_reference/02.04_Model_File_and_Licensing/02.04.01.03.02.02.02_Conversions__pogo_mapping_file__-__POGOCABLING.htm,done,
 constraint-level-mode-context-match,constraint,L1,level,02_System_reference/02.06_Command_Reference/02.06.03.01.03.01_Mode_contexts.htm,done,回填（页面先建；sources 共 3 条，此处只记第一条）
 constraint-timing-mode-context-match,constraint,L1,timing,02_System_reference/02.06_Command_Reference/02.06.03.01.03.01_Mode_contexts.htm,done,回填（页面先建；sources 共 2 条，此处只记第一条）
@@ -86,28 +86,28 @@ model-file,object,file,project,02_System_reference/02.04_Model_File_and_Licensin
 testflow-file,object,file,testflow,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32.03.05_Testflow_file.htm,done,
 stpm-control-file,object,file,project,02_System_reference/02.09_Test_Program_Management/02.09.02.03_STPM_control_file.htm,done,
 spec-set,object,L2,level,02_System_reference/02.06_Command_Reference/02.06.05.01.04.02.09_Spec_sets.htm,skeleton,
-ganging,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.04.05.03_Ganging_utility_blocks.htm,todo,
+ganging,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.04.05.03_Ganging_utility_blocks.htm,done,已建（sources 见页面 frontmatter）
 execution-context,object,L2,run,02_System_reference/02.06_Command_Reference/02.06.07.01.08.05.03.02.03_Using_execution_contexts.htm,done,
 sequencer,object,L1,pattern,02_System_reference/02.06_Command_Reference/02.06.07.01.01.03_The_sequencer_program.htm,skeleton,
 tpt-generate-device-dir,object,L2,project,02_System_reference/02.09_Test_Program_Management/02.09.02.03.16_tpt_generate_device_dir.htm,skeleton,
 dc-scale-xps256-card,object,n/a,pin,02_System_reference/02.05_Test_Head_Cards/02.05.05.03_DC_Scale_XPS256_card.htm,done,
 dc-scale-uhc4t-card,object,n/a,pin,02_System_reference/02.05_Test_Head_Cards/02.05.05.02_DC_Scale_UHC4T_card.htm,done,并入 dc-scale-uhc4-uhc4t-card（DUT 板侧那章）
 utility-card,object,n/a,pin,02_System_reference/02.05_Test_Head_Cards/02.05.08.04_Utility_Card.htm,done,
-dut-board-design-reference,concept,n/a,project,02_System_reference/02.03_DUT_board_design_reference/02.03_DUT_board_design_reference.htm,todo,
+dut-board-design-reference,concept,n/a,project,02_System_reference/02.03_DUT_board_design_reference/02.03_DUT_board_design_reference.htm,done,已建（sources 见页面 frontmatter）
 utility-power-supplies,object,n/a,project,02_System_reference/02.03_DUT_board_design_reference/02.03.05_Utility_power_supplies.htm,done,
 utility-pogo-block-utility-card-v93000-exa-scale-systems,object,n/a,project,02_System_reference/02.03_DUT_board_design_reference/02.03.06.08.02_Utility_pogo_block_-_Utility_Card__V93000_EXA_Scale_systems.htm,done,
-direct-probe-stiffener,concept,n/a,project,02_System_reference/02.03_DUT_board_design_reference/02.03.12.01.02_Direct-Probe_stiffener.htm,todo,
-layout-information-dut-board,concept,n/a,project,02_System_reference/02.03_DUT_board_design_reference/02.03.12.01.08_Layout_information__DUT_board.htm,todo,
+direct-probe-stiffener,concept,n/a,project,02_System_reference/02.03_DUT_board_design_reference/02.03.12.01.02_Direct-Probe_stiffener.htm,done,已建（sources 见页面 frontmatter）
+layout-information-dut-board,concept,n/a,project,02_System_reference/02.03_DUT_board_design_reference/02.03.12.01.08_Layout_information__DUT_board.htm,done,已建（sources 见页面 frontmatter）
 technology-file-for-a-device,object,file,project,01_Getting_started/01.01_SmarTest_Work_Center/01.01.07.02.01.02_Technology_file_for_a_device.htm,done,并入 technology-file
 global-section,object,file,project,02_System_reference/02.04_Model_File_and_Licensing/02.04.01.03.02.01_GLOBAL_section.htm,done,
-edf-data-organization,concept,n/a,results,02_System_reference/02.10_Data_Logging/02.10.01.06.01_EDF_data_organization.htm,todo,
-edf-data-types,concept,n/a,results,02_System_reference/02.10_Data_Logging/02.10.01.06.02_EDF_data_types.htm,todo,
+edf-data-organization,concept,n/a,results,02_System_reference/02.10_Data_Logging/02.10.01.06.01_EDF_data_organization.htm,done,已建（sources 见页面 frontmatter）
+edf-data-types,concept,n/a,results,02_System_reference/02.10_Data_Logging/02.10.01.06.02_EDF_data_types.htm,done,已建（sources 见页面 frontmatter）
 data-logging-profiles,object,file,results,02_System_reference/02.10_Data_Logging/02.10.01.02_Data_Logging_Profiles.htm,done,
 structure-of-a-tmlimits-csv-file,object,file,testmethod,02_System_reference/02.10_Data_Logging/02.10.01.08.01.01.03.01_Structure_of_a_TMLimits_CSV_file.htm,done,并入 test-number-generator-and-tmlimits
 alphabetical-list-of-flags,object,L3,testmethod,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32.01.02.07.01_Alphabetical_list_of_flags.htm,done,
 special-test-suites,object,file,testflow,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32.01.02.01.02_Special_test_suites.htm,done,
-command-reference,concept,n/a,project,02_System_reference/02.06_Command_Reference/02.06_Command_Reference.htm,todo,
-timing-setup-commands,concept,n/a,timing,02_System_reference/02.06_Command_Reference/02.06.06_Timing_Setup_Commands.htm,todo,
+command-reference,concept,n/a,project,02_System_reference/02.06_Command_Reference/02.06_Command_Reference.htm,done,已建（sources 见页面 frontmatter）
+timing-setup-commands,concept,n/a,timing,02_System_reference/02.06_Command_Reference/02.06.06_Timing_Setup_Commands.htm,done,已建（sources 见页面 frontmatter）
 event-base,object,L3,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.63.01_EVENT_BASE.htm,done,
 event-waveform-vfim,object,L3,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.63.38_EVENT_WAVEFORM_VFIM.htm,done,和已有的 event-waveform-vfvm 是**两套**（63.38 / 63.39）
 dc-result-accessor,object,L3,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.28_DC_RESULT_ACCESSOR.htm,done,
@@ -115,16 +115,16 @@ dps-power-flags-get-functions,object,L3,run,02_System_reference/02.07_Test_Metho
 spmu-pin-task-mode,object,L3,level,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.234.01.24_SPMU_PIN_TASK.mode.htm,done,
 smartcalc-framework,object,L3,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.10_SmartCalc_framework.htm,done,
 smartrdi,object,L3,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.13_SmartRDI.htm,done,并入 smartrdi-tmu-test-setup、setting-up-dc-scale-pins-with-smartrdi
-smartrdi-vector-and-protocol-programming,concept,n/a,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.13.24_SmartRDI__Vector_and_protocol_programming.htm,todo,
+smartrdi-vector-and-protocol-programming,concept,n/a,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.13.24_SmartRDI__Vector_and_protocol_programming.htm,done,已建（sources 见页面 frontmatter）
 rdi-configure-file,object,file,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.13.04_RDI_Configure_file.htm,done,
-dc-test-programming,concept,n/a,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.03.02_DC_Test_Programming.htm,todo,
-controlling-multiple-sites,concept,n/a,run,02_System_reference/02.07_Test_Method_Reference/02.07.03.13_Controlling_Multiple_Sites.htm,todo,
-how-to-create-a-universal-test-method-class,concept,n/a,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.02.02.02_How_to_create_a_universal_test_method_class.htm,todo,
-equation-based-level-setup,concept,n/a,level,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.14.02_Equation_based_level_setup.htm,todo,
+dc-test-programming,concept,n/a,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.03.02_DC_Test_Programming.htm,done,已建（sources 见页面 frontmatter）
+controlling-multiple-sites,concept,n/a,run,02_System_reference/02.07_Test_Method_Reference/02.07.03.13_Controlling_Multiple_Sites.htm,done,已建（sources 见页面 frontmatter）
+how-to-create-a-universal-test-method-class,concept,n/a,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.02.02.02_How_to_create_a_universal_test_method_class.htm,done,已建（sources 见页面 frontmatter）
+equation-based-level-setup,concept,n/a,level,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.14.02_Equation_based_level_setup.htm,done,已建（sources 见页面 frontmatter）
 dpspins-resources,object,L2,pin,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.14.02.03.07.01_DPSPINS_resources.htm,done,
 protocol-editor,object,gui,pattern,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.22_Protocol_editor.htm,done,
 test-summary-tab,object,gui,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.13.03.02.01_Test_summary_tab.htm,done,
-setting-chart-display-options,concept,n/a,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.13.02.04.05_Setting_chart_display_options.htm,todo,
+setting-chart-display-options,concept,n/a,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.13.02.04.05_Setting_chart_display_options.htm,done,已建（sources 见页面 frontmatter）
 raw-data-views,object,gui,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.13.03.03.01_Raw_data_views.htm,done,
 mtp-memory-test,object,L2,pattern,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.06.17_MTP_MEMORY_TEST.htm,done,
 apg-pattern-file,object,file,pattern,02_System_reference/02.12_Memory_Test_Plus_7.10.2/02.12.03.03.02_APG_pattern_file.htm,done,
@@ -201,25 +201,25 @@ smc-synchronize,object,L2,testmethod,02_System_reference/02.07_Test_Method_Refer
 for-each-site-end,object,L2,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.72_FOR_EACH_SITE_END.htm,done,
 for-each-site-begin,object,L2,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.70_FOR_EACH_SITE_BEGIN.htm,done,
 digital-capture-test,object,L2,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.35_DIGITAL_CAPTURE_TEST.htm,done,
-setting-up-dc-scale-pins-with-smartrdi,concept,n/a,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.13.12.02_Setting_up_DC_Scale_pins_with_SmartRDI.htm,todo,
-smartrdi-tmu-test-setup,concept,n/a,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.13.21_SmartRDI__TMU_test_setup.htm,todo,
-dut-interface-layout,concept,n/a,project,02_System_reference/02.03_DUT_board_design_reference/02.03.03.01_DUT_interface_layout.htm,todo,
-utility-lines,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.04_Utility_lines.htm,todo,
+setting-up-dc-scale-pins-with-smartrdi,concept,n/a,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.13.12.02_Setting_up_DC_Scale_pins_with_SmartRDI.htm,done,已建（sources 见页面 frontmatter）
+smartrdi-tmu-test-setup,concept,n/a,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.13.21_SmartRDI__TMU_test_setup.htm,done,已建（sources 见页面 frontmatter）
+dut-interface-layout,concept,n/a,project,02_System_reference/02.03_DUT_board_design_reference/02.03.03.01_DUT_interface_layout.htm,done,已建（sources 见页面 frontmatter）
+utility-lines,concept,n/a,pin,02_System_reference/02.03_DUT_board_design_reference/02.03.04_Utility_lines.htm,done,已建（sources 见页面 frontmatter）
 stpm-merge-rules-file,object,file,project,02_System_reference/02.09_Test_Program_Management/02.09.02.04_STPM_merge_rules_file.htm,done,
-setting-up-a-shmoo-test-with-the-shmoo-tool,concept,n/a,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.25.03.02_Setting_up_a_shmoo_test_with_the_Shmoo_Tool.htm,todo,
+setting-up-a-shmoo-test-with-the-shmoo-tool,concept,n/a,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.25.03.02_Setting_up_a_shmoo_test_with_the_Shmoo_Tool.htm,done,已建（sources 见页面 frontmatter）
 pin-configuration-tool,object,gui,pin,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.18_Pin_configuration_tool.htm,done,
 signal-analyzer,object,gui,results,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.26_Signal_Analyzer.htm,done,
 pin-group-editor,object,gui,pin,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.18.03.02_Pin_group_editor.htm,done,
-test-number-generator-and-tmlimits,concept,n/a,results,02_System_reference/02.10_Data_Logging/02.10.01.08.01_Test_Number_Generator_and_TMLimits.htm,todo,
+test-number-generator-and-tmlimits,concept,n/a,results,02_System_reference/02.10_Data_Logging/02.10.01.08.01_Test_Number_Generator_and_TMLimits.htm,done,已建（sources 见页面 frontmatter）
 dfgp,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.60_DFGP__DFGP__-__DeFine_GrouP.htm,done,
 psas,object,L1,results,02_System_reference/02.06_Command_Reference/02.06.10.02.11_PSAS__-__Power_Supply_Accumulated_Status.htm,done,
 level-equation-file,object,file,level,02_System_reference/02.07_Test_Method_Reference/02.07.11.01.05.01_Level_equation_file.htm,skeleton,内容严格限定 USE_PROTOCOL/.prot_lev；泛指的 equation set 文件格式在 `level-file`，页内显式指过去
-offline-result-emulation,concept,n/a,run,02_System_reference/02.07_Test_Method_Reference/02.07.12_Offline_Result_Emulation.htm,todo,章首篇，有完整定义句；可追加 .02 Concept_of / .05 setup_file 为第二三 sources
+offline-result-emulation,concept,n/a,run,02_System_reference/02.07_Test_Method_Reference/02.07.12_Offline_Result_Emulation.htm,done,已建（sources 见页面 frontmatter）
 pin-configuration-master-file,object,file,pin,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.18.05_Pin_configuration_master_file.htm,skeleton,建页后须把本篇从 pin-configuration-file.md 的 sources 摘掉（否则两页都自称拥有它）
 tpt-import-from-device,object,L3,project,02_System_reference/02.09_Test_Program_Management/02.09.02.03.15_tpt_import_from_device.htm,skeleton,与已建的 tpt-generate-device-dir 对称；注意 stpm-merge-rules-file 明说不构成依赖
 dc-scale-limits-editor,object,gui,pin,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.18.03.06_DC_Scale_Limits_editor.htm,skeleton,同级兄弟 dps-pins-editor / utility-pins-editor 已建，对称
 edl-file,object,file,results,03_Use_cases_and_application_papers/03.14_Application_Papers/03.14.10.04_The_V93000_Data_Logging_Architecture.htm,skeleton,定义句在此篇：「the terms DataCollection file and EDL file have become synonymous」
-flag,concept,n/a,testflow,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32.01.02.07_Flags.htm,todo,flag 对象本身；清单侧已建 `alphabetical-list-of-flags`，勿重复
+flag,concept,n/a,testflow,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32.01.02.07_Flags.htm,done,已建（sources 见页面 frontmatter）
 flex-relay,object,L2,pin,02_System_reference/02.07_Test_Method_Reference/02.07.04.01.68_FLEX_RELAY.htm,done,stages/pin.md 已定 L2；spmu-pin-task-mode 把它写成替代品
 flsh,object,L1,run,02_System_reference/02.06_Command_Reference/02.06.02.02.124_FLSH_-__FLuSH_buffered_commands.htm,done,⚠️ 与已建 `flush`（L2）**只差一个字母、是另一件东西**；flush.md 与 stages/run.md 已明写要各建一页
 pin-string,object,L2,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.02.02.02_How_to_create_a_universal_test_method_class.htm,done,⚠️ 是 test method 的 PinString **参数类型**，不是 02.06 的 PADS 命令（词面匹配会指错）
@@ -243,15 +243,15 @@ testflow-variable,object,file,testflow,02_System_reference/02.09_Test_Program_Ma
 timing-specification,object,file,timing,02_System_reference/02.06_Command_Reference/02.06.06.01.05_Defining_the_timing_specification.htm,done,wavetable + equation set 合成的产物；与 `timing-spec`（类）分层
 universal-test-method-library,object,file,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.02.02_Developing_a_universal_test_method_library.htm,skeleton,本阶段最终产物 lib<工程名>.so，落在 Debug/
 utility-purpose-editor,object,gui,pin,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.18.03.01.05_Utility_Purpose_Editor.htm,done,≠ `utility-pins-editor`（相邻的另一个编辑器）
-waveform-set,concept,n/a,timing,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.34.03_Waveform_and_timing_sets.htm,todo,⚠️ 词面会误配到 02.06 的 JSWF 命令——本页是内存里的逻辑容器，不是命令
+waveform-set,concept,n/a,timing,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.34.03_Waveform_and_timing_sets.htm,done,已建（sources 见页面 frontmatter）
 alias-set-editor,object,gui,pin,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.18.03.04_Alias_Set_Editor.htm,done,pin alias 编辑器；可追加 99.0011 为第二 source
 assign-value-node,object,gui,testflow,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32.01.02.03_Assign_Value_node.htm,skeleton,svlr 在 testflow 侧挂的就是这个节点
 change-device-wizard,object,gui,project,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.03_Change_Device_wizard.htm,done,⚠️ 勿与 HVM 远程命令 ChangeDevice（02.09.01.10.03.02.02.12）合并——词面同、位置不同
-context-pins,concept,L2,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.02.02.02_How_to_create_a_universal_test_method_class.htm,todo,test method 参数类型 ContextPins；勿与已建 `execution-context` 互链
+context-pins,concept,L2,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.02.02.02_How_to_create_a_universal_test_method_class.htm,done,已建（sources 见页面 frontmatter）
 data-retrieval-library,object,L2,results,02_System_reference/02.10_Data_Logging/02.10.01.04_Data_Retrieval_Library.htm,done,DRL，读 data log stream 的 C 库；认领须锁死 02.10.01.04
 dfge,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.59_DFGE__DFGE__-__DeFine_Group_by_Expressions.htm,done,定义表达式型 pin 组；⚠️ 勿据已建 `dfgp` 推内容（dfgp.md 实测 0 命中 DFGE）
 dfpt,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.66_DFPT__DFPT__-__DeFine_PorT.htm,done,定义 port；⚠️ raw 正文小标题误拼作 DFTP，逐字引用须保留并加注
-edf,concept,file,results,02_System_reference/02.10_Data_Logging/02.10.01.06_Event_Data_Logging_Format__EDF.htm,todo,⚠️ **本篇正文 0 句**（602 B 纯子主题清单）。语料全库无 EDF 定义句——页内必须写「语料未写」，不许替它造定义
+edf,concept,file,results,02_System_reference/02.10_Data_Logging/02.10.01.06_Event_Data_Logging_Format__EDF.htm,done,已建（sources 见页面 frontmatter）
 event-formatter,object,gui,results,02_System_reference/02.10_Data_Logging/02.10.02_Event_Formatter.htm,done,把 EDF 落成人读报告；与 `smartest-data-formatter` 分列（mapping-results 已分）
 file-string,object,L2,testmethod,02_System_reference/02.07_Test_Method_Reference/02.07.02.02.02_How_to_create_a_universal_test_method_class.htm,done,test method 参数类型 FileString（SmarTest 7.2.1 起）
 hardware-response-emulator,object,gui,run,02_System_reference/02.08_Setup_and_Result_Tools/02.08.04.32.02.06_Hardware_Response_Emulator.htm,done,HWRE，Run dialog 的 Response Emulator 区；≠ `offline-result-emulation`（ORE）
@@ -361,7 +361,7 @@ udpt,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.299_U
 udup,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.301_UDUP_-__UnDefine_Utility_Purpose.htm,done,§12 自发现：被 1 处链；stage 取自链它的 `[[pin]]`（最近的一段，**不是归属**）
 udut,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.02.02.302_UDUT_-__UnDefine_UTility_line.htm,done,§12 自发现：被 1 处链；stage 取自链它的 `[[pin]]`（最近的一段，**不是归属**）
 udvp,object,L1,pin,02_System_reference/02.06_Command_Reference/02.06.03.02.29_UDVP_-__UnDefine_Virtual_Pin.htm,skeleton,§12 自发现：被 1 处链；stage 取自链它的 `[[pin]]`（最近的一段，**不是归属**）
-index-objects,object,n/a,,,todo,回填（页面先建；sources 共 0 条，此处只记第一条）
+index-objects,object,n/a,,,done,子索引已生成（wiki/objects/index-objects.md）
 hvm-api-requires-online-session,constraint,L3,run,02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.01.04_GetOnlineSmartestSessionID.htm,done,
 blc-commands-require-execution-state,constraint,L2,testmethod,02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.02.01_AbortBLC.htm,done,
 hvm-api-requires-device-loaded,constraint,L3,project,02_System_reference/02.09_Test_Program_Management/02.09.01.10.03.02.01.03_GetFlexLMLicenseState.htm,done,

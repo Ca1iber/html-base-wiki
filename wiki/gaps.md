@@ -5,9 +5,8 @@
 
 ## 一、页面层未建
 
-- `concept` 33 页全部未建（`wiki-plan.csv` 里 `status=todo`）。
 - `object` 有 78 页是骨架：入度低于建页门槛的长尾，**明确决定不补**。
-- `object` 里 `flag` 一行仍是 `todo`：它和 `alphabetical-list-of-flags` 重复，归属待定。
+- `flag` 由 [[flag]]（concept）覆盖，object 不另建——它和 `alphabetical-list-of-flags` 重复。
 - `version` 页 0 张：语料基本是 7.10.3 单版本（夹 7.10.2 的 Memory Test Plus），没有可对照的版本序列。
 
 ## 二、约束覆盖只到 T1
@@ -34,8 +33,8 @@
 ## 五、检查器没覆盖的那几类
 
 `check_pages.py` 只做不依赖语料的检查：一、二、三、五、八、九、十四甲、十五类，
-外加对象页节/frontmatter/sources、对象索引覆盖、映射页六列表头/五节/链接，
-以及排错页「症状先行」/七节/链接。
+外加对象页节/frontmatter/sources、对象索引覆盖、映射页六列表头/五节/链接、
+排错页「症状先行」/七节/链接，以及概念页五节/无报错条件/链接。
 
 **未实现**：
 

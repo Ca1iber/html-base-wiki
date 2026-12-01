@@ -36,3 +36,11 @@
 - 症状先行；报错原文逐字保留（含 `erroroccurs` 这类原文连写）；原因/排查/修复分开，缺材料写「文档未覆盖」
 - `check_pages.py` 新增排错页检查（症状第一节 / 七节 / frontmatter / sources / 链接）
 - `wiki-plan.csv` 的 6 行 error 置 `done`
+
+## [2026-12-01] ingest | 33 个 concept 页完成
+- 分四批：DUT 板/pin 9 页、工程结构与命令组织 8 页、testmethod/SmartRDI 8 页、results/数据日志 8 页
+- 一律「原理优先」：`## 是什么` 讲机制与错用后果，不写操作步骤；`## 报错条件` 不进 concept 页
+- 文档矛盾按「并列记录、不选边」处理（默认值、版本号、适用范围等），推断均标「推断」
+- `check_pages.py` 新增概念页检查（五节 / frontmatter / sources / 链接）
+- `wiki-plan.csv` 33 行 concept 置 `done`；`flag` 的 object 重复行由 concept 页覆盖
+- 页面层至此只剩 78 个 object 长尾骨架（决定不补）与 version 页（语料单版本，未建）
