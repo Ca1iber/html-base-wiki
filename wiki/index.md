@@ -40,7 +40,14 @@
 
 ## 排错 / 版本
 
-（待建）
+- [[error-workspace-in-use]] — 启动报 Workspace in use / No locks available
+- [[error-model-file-rejected-at-startup]] — 启动时 model file 被拒（四类 IOCHANNEL 错误）
+- [[error-flexlm-license-codes]] — FlexLM 许可证错误码 -1 至 -26
+- [[error-result-server-transmission-timeout]] — Result Server 数据传输超时
+- [[error-data-queue-empty]] — 执行 memory pattern 报 Data Queue Empty
+- [[error-utility-power-supply-not-enabled]] — Utility 电源未启用
+
+（版本页待建）
 
 ## 已知缺口
 

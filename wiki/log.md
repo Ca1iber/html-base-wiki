@@ -30,3 +30,9 @@
 - `check_pages.py` 新增映射页检查（六列表头 / 五节 / frontmatter / sources / 链接）
 - 顺手修正 [[testflow]]：补 `ExecTestflow`（`02.09.01.10.03.02.02.22`），原「未找到异步执行清单」改为事实记录
 - `wiki-plan.csv` 的 9 行 mapping 置 `done`
+
+## [2026-12-01] ingest | 6 个 error 排错页完成
+- 覆盖 workspace 占用、model file 被拒、FlexLM 错误码、Result Server 超时、Data Queue Empty、Utility 电源未启用
+- 症状先行；报错原文逐字保留（含 `erroroccurs` 这类原文连写）；原因/排查/修复分开，缺材料写「文档未覆盖」
+- `check_pages.py` 新增排错页检查（症状第一节 / 七节 / frontmatter / sources / 链接）
+- `wiki-plan.csv` 的 6 行 error 置 `done`

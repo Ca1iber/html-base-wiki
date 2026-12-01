@@ -406,6 +406,58 @@ def check_mappings():
     return ok
 
 
+def check_errors():
+    """排错页：症状先行、必备节、frontmatter、sources、悬空链接。"""
+    ok = True
+    files = sorted((WIKI / 'errors').glob('*.md')) if (WIKI / 'errors').exists() else []
+    bad_rows = []
+    need = ['症状', '可能原因', '排查步骤', '解决 / 绕过', '适用边界', '出处', '相关']
+    have = {p.stem for p in WIKI.rglob('*.md')}
+    for p in files:
+        text = read(p)
+        fm, lines = parse_frontmatter(text)
+        secs = h2_map(lines)
+        order = [m.group(1).strip() for m in
+                 [re.match(r'^##\s+(.+?)\s*$', x) for x in lines] if m]
+        probs = []
+        if fm is None or fm.get('type') != 'error':
+            probs.append('type')
+        else:
+            if fm.get('verified') not in ('doc-only', 'tested'):
+                probs.append('verified')
+            src = fm.get('sources')
+            if not isinstance(src, list) or not src:
+                probs.append('sources')
+            else:
+                bad = [s for s in src if s not in DOCS_BY_REL]
+                if bad:
+                    probs.append('sources 查不到:' + bad[0])
+        for name in need:
+            if not any(k.startswith(name) for k in secs):
+                probs.append('缺节:' + name)
+        if not order or order[0] != '症状':
+            probs.append('症状不是第一节')
+        body = strip_code(text)
+        for t in RE_WIKILINK.findall(body):
+            t = t.strip()
+            if t and t not in have:
+                probs.append('悬空:[[' + t + ']]')
+                break
+        if probs:
+            ok = False
+            bad_rows.append((p.stem, probs))
+    w('## 排错页 — 节 / frontmatter / sources')
+    w()
+    w(f'- 排错页 **{len(files)}** 个')
+    if not bad_rows:
+        w('- ✅ 全部通过（症状先行 / 七节 / frontmatter / sources / 链接）')
+    else:
+        for stem, probs in bad_rows:
+            w(f'- ❌ `{stem}`：{"; ".join(probs)}')
+    w()
+    return ok
+
+
 def main():
     if (sys.stdout.encoding or '').lower().replace('-', '') != 'utf8':
         sys.stdout.reconfigure(encoding='utf-8', errors='replace')
@@ -431,6 +483,7 @@ def main():
         ('对象页 节/frontmatter/sources', check_objects()),
         ('对象页 index 覆盖', check_object_index()),
         ('映射页 节/frontmatter/sources', check_mappings()),
+        ('排错页 节/frontmatter/sources', check_errors()),
     ]
     w('## 汇总')
     w()
